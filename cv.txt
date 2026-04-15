@@ -1,0 +1,50 @@
+Suriya M
++91 9597540125 | suriyacardecs@gmail.com | github.com/suriyamanoharan73 | linkedin.com/in/suriyacardecs7
+
+PROFESSIONAL SUMMARY
+Innovative Software Engineer with 1.6 years of experience building scalable web applications using FastAPI, React, and PostgreSQL. Experienced in deploying cloud-based systems on AWS and Google Cloud (GCS), along with configuring Nginx for server management and load balancing. Strong background in developing high-performance APIs, optimizing databases, and integrating frontend frameworks to deliver seamless user experiences. Skilled in cross-functional collaboration, troubleshooting complex issues, and implementing solutions that improve system reliability, scalability, and security.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript (TypeScript), C++
+Frameworks: FastAPI, Django, React, Next.js, Tailwind CSS
+Databases: PostgreSQL, MongoDB, MySQL
+Cloud & DevOps: AWS, GCS, Linux, Git, Nginx, Firebase
+Tools: Postman, Mirth Connect
+Core Skills: API Design, System Design, Problem Solving, Debugging
+
+WORK EXPERIENCE
+Software Engineer | Oct 2024 – Mar 2026
+ApplogiQ, Tiruppur, India
+- Developed scalable full-stack applications using FastAPI, Django, React, and Next.js.
+- Improved PostgreSQL query performance and ensured secure data handling.
+- Deployed applications on AWS and GCS with Nginx-based load balancing.
+- Designed RESTful APIs and integrated them with frontend systems.
+- Implemented authentication and validation to enhance security.
+
+PROJECTS
+
+Farallon (Healthcare System) — Fullstack Developer
+- Built a multi-tenant healthcare system for insurance claims using Django.
+- Optimized PostgreSQL for large-scale medical data processing.
+- Automated workflows reducing manual effort significantly.
+- Integrated HL7 messaging using Mirth Connect over WebSockets.
+
+Ayushya — Backend Developer
+- Developed backend services using FastAPI and PostgreSQL.
+- Integrated AI-based medical assistance using OpenAI APIs.
+- Implemented real-time voice interaction using WebSockets.
+- Designed secure API architecture with authentication and validation.
+
+ShopQ — Backend Developer
+- Built backend for e-commerce platform handling orders and users.
+- Integrated Razorpay for payments and Shiprocket for delivery.
+- Developed notification system (SMS, WhatsApp, Email, Push).
+- Implemented return, replacement, and cancellation workflows.
+
+EDUCATION
+B.E. Mechanical Engineering | 2020 – 2024
+Anna University Regional Campus, Coimbatore
+GPA: 8.36 / 10.0
+
+ACHIEVEMENTS
+- Rising Star Award (2025) — Recognized for outstanding performance at ApplogiQ.
